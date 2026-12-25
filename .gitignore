@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+*.env
+# your own logs and dash backups
+*.csv
+*.dl
+*.dlz
+*.tgz
+# XML made for your ECU's serial
+Holley_*_dash.xml
