@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RealDashCAN version="2">
+  <frames>
+    <frame id="0x1E0057FF" endianess="big" endianness="big">
+      <value name="HX 001 RPM" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+      <value targetId="37" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+    </frame>
+    <frame id="0x1E0097FF" endianess="big" endianness="big">
+      <value name="HX 002 Inj PW" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+      <value targetId="35" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+    </frame>
+    <frame id="0x1E0197FF" endianess="big" endianness="big">
+      <value name="HX 006 AFR" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+      <value targetId="0" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+    </frame>
+    <frame id="0x1E0157FF" endianess="big" endianness="big">
+      <value name="HX 005 Target AFR" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+      <value targetId="2" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+    </frame>
+    <frame id="0x1E0597FF" endianess="big" endianness="big">
+      <value name="HX 022 Timing" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+      <value targetId="38" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+    </frame>
+    <frame id="0x1E0717FF" endianess="big" endianness="big">
+      <value name="HX 028 MAP kPa" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+      <value targetId="31" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+    </frame>
+    <frame id="0x1E0757FF" endianess="big" endianness="big">
+      <value name="HX 029 TPS" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+      <value targetId="42" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+    </frame>
+    <frame id="0x1E0797FF" endianess="big" endianness="big">
+      <value name="HX 030 MAT" offset="0" length="4" endianess="big" endianness="big" float="true" units="F"></value>
+      <value targetId="27" offset="0" length="4" endianess="big" endianness="big" float="true" units="F"></value>
+    </frame>
+    <frame id="0x1E07D7FF" endianess="big" endianness="big">
+      <value name="HX 031 Coolant" offset="0" length="4" endianess="big" endianness="big" float="true" units="F"></value>
+      <value targetId="14" offset="0" length="4" endianess="big" endianness="big" float="true" units="F"></value>
+    </frame>
+    <frame id="0x1E0857FF" endianess="big" endianness="big">
+      <value name="HX 033 Battery" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+      <value targetId="12" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+    </frame>
+    <frame id="0x1E0897FF" endianess="big" endianness="big">
+      <value name="HX 034 Oil psi" offset="0" length="4" endianess="big" endianness="big" float="true" units="psi"></value>
+      <value targetId="151" offset="0" length="4" endianess="big" endianness="big" float="true" units="psi"></value>
+    </frame>
+    <frame id="0x1E08D7FF" endianess="big" endianness="big">
+      <value name="HX 035 Fuel psi" offset="0" length="4" endianess="big" endianness="big" float="true" units="psi"></value>
+      <value targetId="202" offset="0" length="4" endianess="big" endianness="big" float="true" units="psi"></value>
+    </frame>
+    <frame id="0x1E1F97FF" endianess="big" endianness="big">
+      <value name="HX 126 Boost psi" offset="0" length="4" endianess="big" endianness="big" float="true" units="psi"></value>
+    </frame>
+    <frame id="0x1E3717FF" endianess="big" endianness="big">
+      <value name="HX 220 MPH" offset="0" length="4" endianess="big" endianness="big" float="true" units="mph"></value>
+      <value targetId="81" offset="0" length="4" endianess="big" endianness="big" float="true" units="mph"></value>
+    </frame>
+    <frame id="0x1E4A97FF" endianess="big" endianness="big">
+      <value name="HX 298 Flex Input1" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+    </frame>
+    <frame id="0x1E4AD7FF" endianess="big" endianness="big">
+      <value name="HX 299 Wheel spd Input2" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+    </frame>
+    <frame id="0x1E0B17FF" endianess="big" endianness="big">
+      <value name="HX 044 Fan1 status" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+      <value targetId="153" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+    </frame>
+    <frame id="0x1E0B57FF" endianess="big" endianness="big">
+      <value name="HX 045 Fan2 status" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+    </frame>
+    <frame id="0x1E0B97FF" endianess="big" endianness="big">
+      <value name="HX 046 FP2 status" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+    </frame>
+    <frame id="0x1E36D7FF" endianess="big" endianness="big">
+      <value name="HX 219 Gear" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+      <value targetId="200" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+    </frame>
+    <frame id="0x1E05D7FF" endianess="big" endianness="big">
+      <value name="HX 023 Knock retard" offset="0" length="4" endianess="big" endianness="big" float="true" units="deg"></value>
+      <value targetId="28" offset="0" length="4" endianess="big" endianness="big" float="true"></value>
+    </frame>
+  </frames>
+</RealDashCAN>
