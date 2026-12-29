@@ -9,3 +9,5 @@ __pycache__/
 *.tgz
 # XML made for your ECU's serial
 Holley_*_dash.xml
+# files customize_kit.py makes for your car
+My_Holley_*
